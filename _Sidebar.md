@@ -1,3 +1,5 @@
+---
+
 - [규칙](https://github.com/kyu-kim-kr/airbnb)
 
 ---
