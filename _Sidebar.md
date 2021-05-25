@@ -2,6 +2,8 @@
 ## 엘리비모큐
 
 #### [규칙](https://github.com/kyu-kim-kr/airbnb)
+#### [Mock API 문서](https://documenter.getpostman.com/view/15273575/TzRa8QVw#4b5b3ded-b434-433f-8628-9b4393b00272
+)
 <details>
     <summary>회고록</summary>
 
