@@ -20,9 +20,9 @@
     - [05-27](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#05-27)
     - [05-28](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#05-28)
 - 3주차
-    - [05-24](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#05-31)
-    - [05-25](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#06-01)
-    - [05-26](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#06-02)
-    - [05-27](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#06-03)
-    - [05-28](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#06-04)
+    - [05-31](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#05-31)
+    - [06-01](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#06-01)
+    - [06-02](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#06-02)
+    - [06-03](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#06-03)
+    - [06-04](https://github.com/kyu-kim-kr/airbnb/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#06-04)
 </details>
